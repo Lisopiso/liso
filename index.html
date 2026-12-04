@@ -98,7 +98,7 @@
 </script>
 
     <h2>Abstract</h2>
-    <p>Your text here.</p>\
+    <p>Your text here.</p>
 <!-- Placeholder for total word count -->
 <p id="totalWordCount"></p>
 <hr>
@@ -125,7 +125,7 @@
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
   // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+ window.addEventListener('load', displayTotalWordCount);
 </script>
   </div>
 </body>
