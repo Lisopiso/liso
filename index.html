@@ -287,9 +287,12 @@
   const FinancialCount = displayWordCount("Financial_InText");
   const MHDCount = displayWordCount("MHD_InText");
   const NDCount = displayWordCount("ND_InText");
+  const LimitsCount = displayWordCount("Limits_InText");
+  const ConclusionCount = displayWordCount("Conclusion_InText");
 
 
-  const totalWordCount = IntroductionCount + AnalysisCount + FinancialCount + MHDCount + NDCount;
+
+  const totalWordCount = IntroductionCount + AnalysisCount + FinancialCount + MHDCount + NDCount + LimitsCount + ConclusionCount;
 
   document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
 }
