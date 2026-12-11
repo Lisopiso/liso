@@ -51,6 +51,18 @@
     a:link, a:visited {
   color: #003366;
 }
+    .ref-list {
+  column-count: 2;
+  column-gap: 30px;
+  padding-left: 20px;
+}
+.ref-list li {
+  break-inside: avoid;
+  margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+  .ref-list { column-count: 1; }
+}
   </style>
 </head>
 <body>
@@ -254,17 +266,20 @@
          <div id="Ref_InText">
  <h2 id="Ref">References</h2>
   <p>
-  1. World Health Organization (2026) Mental disorders.
-  2. NHS England Digital (2025) Adult Psychiatric Morbidity Survey: Survey of Mental Health and Wellbeing, England, 2023/24.
-  3. NHS England Digital (2025) Chapter 1: Common mental health conditions.
-  4. Alzheimer's Society (2024) What are the costs of dementia diagnosis and care in the UK?
-  5.Cardoso, F. and McHayle, Z. (2024) The economic and social costs of mental ill health. Centre for Mental Health.
-  6.NHS England (2024) Annual report and accounts 2023 to 2024. London: NHS England, p. 22.
-  7.NHS (n.d.) Causes of dementia.
-  8.Mayberg, H.S. et al. (2005) ‘Deep brain stimulation for treatment-resistant depression’, Neuron, 45(5), pp. 651–660.
-  9.Pons-Monnier, G.K., Elgohary, M., Scheitler, K.M., Oesterle, T., Lee, K.H. and Hawkes, M.A. (2026) ‘Deep brain stimulation in chronic posttraumatic stress disorder: A systematic review’, The Journal of Neuropsychiatry and Clinical Neurosciences, 38(1), pp. 13–22.
-  10.Oganesian, L.L. and Shanechi, M.M. (2024) ‘Brain–computer interfaces for neuropsychiatric disorders’, Nature Reviews Bioengineering, 2, pp. 653–670.
-  11.Sullivan, C.R.P., Olsen, S. and Widge, A.S. (2021) ‘Deep brain stimulation for psychiatric disorders: From focal brain targets to cognitive networks’, NeuroImage, 225, article 117515.
+ <h2 id="Ref">References</h2>
+<ul class="ref-list">
+  <li>World Health Organization (2026) Mental disorders.</li>
+  <li>NHS England Digital (2025) Adult Psychiatric Morbidity Survey: Survey of Mental Health and Wellbeing, England, 2023/24.</li>
+  <li>NHS England Digital (2025) Chapter 1: Common mental health conditions.</li>
+  <li>Alzheimer's Society (2024) What are the costs of dementia diagnosis and care in the UK?</li>
+  <li>Cardoso, F. and McHayle, Z. (2024) The economic and social costs of mental ill health. Centre for Mental Health.</li>
+  <li>NHS England (2024) Annual report and accounts 2023 to 2024. London: NHS England, p. 22.</li>
+  <li>NHS (n.d.) Causes of dementia.</li>
+  <li>Mayberg, H.S. et al. (2005) ‘Deep brain stimulation for treatment-resistant depression’, Neuron, 45(5), pp. 651-660.</li>
+  <li>Pons-Monnier, G.K., Elgohary, M., Scheitler, K.M., Oesterle, T., Lee, K.H. and Hawkes, M.A. (2026) ‘Deep brain stimulation in chronic posttraumatic stress disorder: A systematic review’, The Journal of Neuropsychiatry and Clinical Neurosciences, 38(1), pp. 13-22.</li>
+  <li>Oganesian, L.L. and Shanechi, M.M. (2024) ‘Brain-computer interfaces for neuropsychiatric disorders’, Nature Reviews Bioengineering, 2, pp. 653-670.</li>
+  <li>Sullivan, C.R.P., Olsen, S. and Widge, A.S. (2021) ‘Deep brain stimulation for psychiatric disorders: From focal brain targets to cognitive networks’, NeuroImage, 225, article 117515.</li>
+</ul>
   </p>
 </div>
 <!-- Placeholder for total word count -->
